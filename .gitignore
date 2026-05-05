@@ -1,4 +1,9 @@
-node_modules/
+# Ignore the node_modules folder inside backend
 backend/node_modules/
-.env
+
+# Ignore the environment file
 backend/.env
+.env
+
+# Ignore any OS specific files
+.DS_Store
